@@ -5,7 +5,7 @@ Pick a court, a date and a free time slot, and get a reminder before the game st
  
 > 🚧 **Work in progress.** I'm building this app to learn native Android development with Kotlin and Jetpack Compose.
  
-<img width="351" height="767" alt="image" src="https://github.com/user-attachments/assets/f42a8c30-0db3-45e2-8e50-08e7e5994bfd" />
+<img width="280" alt="Welcome screen" src="https://github.com/user-attachments/assets/f42a8c30-0db3-45e2-8e50-08e7e5994bfd" />
 
 ## Features
  
